@@ -93,6 +93,8 @@ Maintainer: [Jaemin Cho](https://github.com/j-min/)
 	- 한국어 Word2Vec의 analogy test 데모
 - 나쁜 단어 사전 [[link](http://badworddictionary.xyz/)]
 	- crowdsourced dic about badword in korean
+- patina [[link](https://github.com/devswha/patina)]
+	- 한국어/영어/중국어/일본어 AI 문체 패턴을 탐지하고 의미 보존 제약으로 다시 쓰는 Node.js CLI / agent skill
 
 
 ## 2. Dataset
